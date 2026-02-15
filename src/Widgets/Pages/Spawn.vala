@@ -72,7 +72,7 @@ namespace XdpVala {
             int pid;
             try {
                 results_group.visible = true;
-                pid = portal.spawn.end (res);
+                pid = (int)portal.spawn.end (res);
                 pid_label.label = pid.to_string ();
                 status_label.label = "Process Running";
             }
